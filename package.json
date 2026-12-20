@@ -1,0 +1,12 @@
+{
+  "name": "zaobian",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "灶边 · 离线可用的家庭食材、菜谱与餐饮开销 PWA",
+  "scripts": {
+    "test": "node tests/run-tests.mjs",
+    "test:browser": "node tests/e2e.mjs",
+    "start": "python -m http.server 8787 --bind 127.0.0.1"
+  }
+}

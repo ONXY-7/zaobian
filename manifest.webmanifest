@@ -1,0 +1,35 @@
+{
+  "name": "灶边 · 食材菜谱与餐费账本",
+  "short_name": "灶边",
+  "description": "记食材、找菜谱、算清每一餐；还能把 AI 总结的菜谱一键导入。",
+  "lang": "zh-CN",
+  "dir": "ltr",
+  "id": "./",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "display_override": ["standalone", "minimal-ui"],
+  "background_color": "#F8F3EA",
+  "theme_color": "#1F4D3C",
+  "categories": ["food", "lifestyle", "finance"],
+  "icons": [
+    {
+      "src": "icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
